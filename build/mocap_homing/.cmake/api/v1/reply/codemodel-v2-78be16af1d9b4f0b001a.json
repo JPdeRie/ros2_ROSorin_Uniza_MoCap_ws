@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d326c56134455a4949e7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mocap_homing",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "homing_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homing_controller_node-d110a759f1a7574f7e2f.json",
+					"name" : "homing_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mocap_homing_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mocap_homing_uninstall-de5f857841124bc3ec2d.json",
+					"name" : "mocap_homing_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pid_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pid_controller-75968f49c425247a8b12.json",
+					"name" : "pid_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_transformer_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_transformer_node-d6caca435bbafaab6404.json",
+					"name" : "pose_transformer_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9e44f2edd1d6bc019ad4.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing",
+		"source" : "/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/src/mocap_homing"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

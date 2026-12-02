@@ -1,0 +1,8 @@
+source;share/mocap_homing/hook/cmake_prefix_path.ps1
+source;share/mocap_homing/hook/cmake_prefix_path.dsv
+source;share/mocap_homing/hook/cmake_prefix_path.sh
+source;share/mocap_homing/local_setup.bash
+source;share/mocap_homing/local_setup.dsv
+source;share/mocap_homing/local_setup.ps1
+source;share/mocap_homing/local_setup.sh
+source;share/mocap_homing/local_setup.zsh

@@ -1,0 +1,12 @@
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/uninstall.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/mocap_homing_uninstall.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/pid_controller.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/pose_transformer_node.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/homing_controller_node.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/test.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/edit_cache.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/list_install_components.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/install.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/install/local.dir
+/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing/CMakeFiles/install/strip.dir

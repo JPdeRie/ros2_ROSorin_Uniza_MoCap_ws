@@ -1,0 +1,167 @@
+[0.000000] (-) TimerEvent: {}
+[0.000155] (mocap_homing) JobQueued: {'identifier': 'mocap_homing', 'dependencies': OrderedDict()}
+[0.000173] (mocap_homing) JobStarted: {'identifier': 'mocap_homing'}
+[0.007151] (mocap_homing) JobProgress: {'identifier': 'mocap_homing', 'progress': 'cmake'}
+[0.007963] (mocap_homing) Command: {'cmd': ['/usr/bin/cmake', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/src/mocap_homing', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing'], 'cwd': '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{bdf43665-54c2-5366-a91d-65687ac85d48}'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/software'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('NAME', 'DESKTOP-RKD68TN'), ('WSL_INTEROP', '/run/WSL/559_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/WSL/:/mnt/c/Users/Kamery/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Kamery/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('WT_SESSION', '61bae9e5-07e2-44db-8e4e-5a2602a4bfb7'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099497] (-) TimerEvent: {}
+[0.117156] (mocap_homing) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199589] (-) TimerEvent: {}
+[0.237103] (mocap_homing) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.279592] (mocap_homing) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299682] (-) TimerEvent: {}
+[0.327319] (mocap_homing) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.330533] (mocap_homing) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.332572] (mocap_homing) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.333298] (mocap_homing) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.335921] (mocap_homing) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.386677] (mocap_homing) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.389983] (mocap_homing) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.390151] (mocap_homing) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.390372] (mocap_homing) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.394808] (mocap_homing) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.399718] (-) TimerEvent: {}
+[0.482561] (mocap_homing) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.499820] (-) TimerEvent: {}
+[0.526102] (mocap_homing) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.550562] (mocap_homing) StdoutLine: {'line': b'-- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.599889] (-) TimerEvent: {}
+[0.612343] (mocap_homing) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.615645] (mocap_homing) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.623359] (mocap_homing) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.633573] (mocap_homing) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.645893] (mocap_homing) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.684540] (mocap_homing) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.686775] (mocap_homing) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.699987] (-) TimerEvent: {}
+[0.800233] (-) TimerEvent: {}
+[0.900508] (-) TimerEvent: {}
+[0.911978] (mocap_homing) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.000615] (-) TimerEvent: {}
+[1.100896] (-) TimerEvent: {}
+[1.116116] (mocap_homing) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.201016] (-) TimerEvent: {}
+[1.301311] (-) TimerEvent: {}
+[1.401613] (-) TimerEvent: {}
+[1.501921] (-) TimerEvent: {}
+[1.511937] (mocap_homing) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.524682] (mocap_homing) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.579292] (mocap_homing) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.579474] (mocap_homing) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.602059] (-) TimerEvent: {}
+[1.632405] (mocap_homing) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.633056] (mocap_homing) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.681765] (mocap_homing) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.695671] (mocap_homing) StdoutLine: {'line': b'-- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)\n'}
+[1.701717] (mocap_homing) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.24 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.702114] (-) TimerEvent: {}
+[1.715489] (mocap_homing) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.716688] (mocap_homing) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.716844] (mocap_homing) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.802247] (-) TimerEvent: {}
+[1.834450] (mocap_homing) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.845841] (mocap_homing) StdoutLine: {'line': b'-- Generating done\n'}
+[1.849319] (mocap_homing) StdoutLine: {'line': b'-- Build files have been written to: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing\n'}
+[1.856335] (mocap_homing) CommandEnded: {'returncode': 0}
+[1.856846] (mocap_homing) JobProgress: {'identifier': 'mocap_homing', 'progress': 'build'}
+[1.857778] (mocap_homing) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing', '--', '-j10', '-l10'], 'cwd': '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{bdf43665-54c2-5366-a91d-65687ac85d48}'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/software'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('NAME', 'DESKTOP-RKD68TN'), ('WSL_INTEROP', '/run/WSL/559_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/WSL/:/mnt/c/Users/Kamery/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Kamery/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('WT_SESSION', '61bae9e5-07e2-44db-8e4e-5a2602a4bfb7'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.884802] (mocap_homing) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/pose_transformer_node.dir/src/pose_transformer_node.cpp.o\x1b[0m\n'}
+[1.884960] (mocap_homing) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/pid_controller.dir/src/pid_controller.cpp.o\x1b[0m\n'}
+[1.884997] (mocap_homing) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/pose_transformer_node.dir/src/pose_transformer_main.cpp.o\x1b[0m\n'}
+[1.902381] (-) TimerEvent: {}
+[2.002794] (-) TimerEvent: {}
+[2.086166] (mocap_homing) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libpid_controller.a\x1b[0m\n'}
+[2.102966] (-) TimerEvent: {}
+[2.104306] (mocap_homing) StdoutLine: {'line': b'[ 50%] Built target pid_controller\n'}
+[2.116231] (mocap_homing) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/homing_controller_node.dir/src/homing_controller_node.cpp.o\x1b[0m\n'}
+[2.116379] (mocap_homing) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/homing_controller_node.dir/src/homing_controller_main.cpp.o\x1b[0m\n'}
+[2.203101] (-) TimerEvent: {}
+[2.303435] (-) TimerEvent: {}
+[2.403723] (-) TimerEvent: {}
+[2.504009] (-) TimerEvent: {}
+[2.604722] (-) TimerEvent: {}
+[2.705060] (-) TimerEvent: {}
+[2.805383] (-) TimerEvent: {}
+[2.905685] (-) TimerEvent: {}
+[3.005989] (-) TimerEvent: {}
+[3.106347] (-) TimerEvent: {}
+[3.206698] (-) TimerEvent: {}
+[3.307099] (-) TimerEvent: {}
+[3.407492] (-) TimerEvent: {}
+[3.507787] (-) TimerEvent: {}
+[3.608247] (-) TimerEvent: {}
+[3.708584] (-) TimerEvent: {}
+[3.808897] (-) TimerEvent: {}
+[3.909197] (-) TimerEvent: {}
+[4.009690] (-) TimerEvent: {}
+[4.110145] (-) TimerEvent: {}
+[4.210440] (-) TimerEvent: {}
+[4.310738] (-) TimerEvent: {}
+[4.411051] (-) TimerEvent: {}
+[4.511382] (-) TimerEvent: {}
+[4.611701] (-) TimerEvent: {}
+[4.712059] (-) TimerEvent: {}
+[4.812486] (-) TimerEvent: {}
+[4.912771] (-) TimerEvent: {}
+[5.013081] (-) TimerEvent: {}
+[5.113397] (-) TimerEvent: {}
+[5.213729] (-) TimerEvent: {}
+[5.314013] (-) TimerEvent: {}
+[5.414279] (-) TimerEvent: {}
+[5.514560] (-) TimerEvent: {}
+[5.614838] (-) TimerEvent: {}
+[5.715121] (-) TimerEvent: {}
+[5.815426] (-) TimerEvent: {}
+[5.915675] (-) TimerEvent: {}
+[6.015922] (-) TimerEvent: {}
+[6.116151] (-) TimerEvent: {}
+[6.216396] (-) TimerEvent: {}
+[6.316665] (-) TimerEvent: {}
+[6.416937] (-) TimerEvent: {}
+[6.517390] (-) TimerEvent: {}
+[6.617688] (-) TimerEvent: {}
+[6.717983] (-) TimerEvent: {}
+[6.818274] (-) TimerEvent: {}
+[6.918555] (-) TimerEvent: {}
+[7.018824] (-) TimerEvent: {}
+[7.119103] (-) TimerEvent: {}
+[7.189669] (mocap_homing) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable pose_transformer_node\x1b[0m\n'}
+[7.219267] (-) TimerEvent: {}
+[7.319579] (-) TimerEvent: {}
+[7.380215] (mocap_homing) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable homing_controller_node\x1b[0m\n'}
+[7.419705] (-) TimerEvent: {}
+[7.502535] (mocap_homing) StdoutLine: {'line': b'[100%] Built target pose_transformer_node\n'}
+[7.519804] (-) TimerEvent: {}
+[7.620076] (-) TimerEvent: {}
+[7.620361] (mocap_homing) StdoutLine: {'line': b'[100%] Built target homing_controller_node\n'}
+[7.630063] (mocap_homing) CommandEnded: {'returncode': 0}
+[7.630892] (mocap_homing) JobProgress: {'identifier': 'mocap_homing', 'progress': 'install'}
+[7.636547] (mocap_homing) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing'], 'cwd': '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ubuntu'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{bdf43665-54c2-5366-a91d-65687ac85d48}'), ('HOME', '/home/ubuntu'), ('OLDPWD', '/home/ubuntu/software'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ubuntu'), ('NAME', 'DESKTOP-RKD68TN'), ('WSL_INTEROP', '/run/WSL/559_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/WSL/:/mnt/c/Users/Kamery/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Kamery/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('WT_SESSION', '61bae9e5-07e2-44db-8e4e-5a2602a4bfb7'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/build/mocap_homing'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.640330] (mocap_homing) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.640694] (mocap_homing) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[7.641002] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/lib/mocap_homing/libpid_controller.a\n'}
+[7.645476] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/lib/mocap_homing/pose_transformer_node\n'}
+[7.649738] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/lib/mocap_homing/homing_controller_node\n'}
+[7.654342] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/include/mocap_homing/homing_controller_node.hpp\n'}
+[7.658660] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/include/mocap_homing/pid_controller.hpp\n'}
+[7.662978] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/include/mocap_homing/pose_transformer_node.hpp\n'}
+[7.668038] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/launch/homing.launch.py\n'}
+[7.672860] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/config/homing_params.yaml\n'}
+[7.677792] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/ament_index/resource_index/package_run_dependencies/mocap_homing\n'}
+[7.682457] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/ament_index/resource_index/parent_prefix_path/mocap_homing\n'}
+[7.686686] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/environment/ament_prefix_path.sh\n'}
+[7.691490] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/environment/ament_prefix_path.dsv\n'}
+[7.695963] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/environment/path.sh\n'}
+[7.700329] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/environment/path.dsv\n'}
+[7.705013] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/local_setup.bash\n'}
+[7.709529] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/local_setup.sh\n'}
+[7.714097] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/local_setup.zsh\n'}
+[7.718610] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/local_setup.dsv\n'}
+[7.720111] (-) TimerEvent: {}
+[7.723875] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/package.dsv\n'}
+[7.728551] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/ament_index/resource_index/packages/mocap_homing\n'}
+[7.733196] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/cmake/mocap_homingConfig.cmake\n'}
+[7.737612] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/cmake/mocap_homingConfig-version.cmake\n'}
+[7.741717] (mocap_homing) StdoutLine: {'line': b'-- Symlinking: /home/ubuntu/software/ros2_ROSorin_Uniza_MoCap_ws/install/mocap_homing/share/mocap_homing/package.xml\n'}
+[7.747340] (mocap_homing) CommandEnded: {'returncode': 0}
+[7.767417] (mocap_homing) JobEnded: {'identifier': 'mocap_homing', 'rc': 0}
+[7.767860] (-) EventReactorShutdown: {}

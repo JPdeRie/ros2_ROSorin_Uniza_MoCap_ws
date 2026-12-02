@@ -1,0 +1,46 @@
+pose_transformer_node:
+  ros__parameters:
+    input_topic: "/vrpn_mocap/ROSorin/pose"
+    output_topic: "/mocap/robot/pose"
+    output_frame_override: ""
+
+    # 6-DOF rigid-body offset (applied in the mocap rigid body's local frame)
+    # Default: 5 cm forward in X. Adjust roll/pitch/yaw (radians) if needed.
+    offset_x: 0.0
+    offset_y: 0.0
+    offset_z: 0.0
+    offset_roll: 0.0
+    offset_pitch: 0.0
+    offset_yaw: 0.0
+
+homing_controller_node:
+  ros__parameters:
+    pose_topic: "/mocap/robot/pose"
+    cmd_vel_topic: "/cmd_vel"
+
+    # Target: [0, 0, z] with X forward (0.0 rad)
+    target_x: 0.0
+    target_y: 0.0
+    target_yaw: 0.0
+
+    # Precision tolerances and watchdog
+    pos_tolerance: 0.0005       # 5 mm
+    yaw_tolerance: 0.0175      # ~1.0 deg
+    settle_duration: 1.0       # Must stay inside tolerance for 1.0 s
+    pose_timeout: 0.5          # Stop robot if mocap drops for > 0.5 s
+    control_rate_hz: 50.0
+    hold_after_completion: false
+
+# Conservative initial PID gains (tune on hardware)
+    kp_linear: 1.2              # Proportional gain (X/Y): higher = faster approach, too high = overshoot/oscillation
+    ki_linear: 0.15             # Integral gain (X/Y): eliminates steady-state offset from floor friction or wheel deadband
+    kd_linear: 0.05             # Derivative gain (X/Y): damps momentum to reduce overshoot, too high = jittery motion
+    max_linear_vel: 0.10        # Hard speed cap for linear X and Y commands in m/s
+    max_linear_integral: 0.05   # Anti-windup clamp on accumulated linear error (m*s) to prevent runaway overshoot
+
+    kp_angular: 1.5             # Proportional gain (yaw): higher = snappier rotation, too high = hunting left/right
+    ki_angular: 0.10            # Integral gain (yaw): overcomes rotational friction/stiction for final heading precision
+    kd_angular: 0.05            # Derivative gain (yaw): damps rotational inertia as the robot approaches target yaw
+    max_angular_vel: 0.10        # Hard speed cap for yaw rotation rate in rad/s
+    max_angular_integral: 0.05  # Anti-windup clamp on accumulated yaw error (rad*s) to prevent rotational overshoot
+
